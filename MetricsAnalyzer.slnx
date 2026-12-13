@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MetricsAnalyzer.vcxproj" Id="eb76f594-ee57-4476-9eb1-40a899311ef5" />
+</Solution>

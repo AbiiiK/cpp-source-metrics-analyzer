@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.exe
+# Local builds
+build/
+metrics-analyzer
+results.csv
+results.txt
+.DS_Store
